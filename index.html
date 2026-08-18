@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>100 AI Mega-Prompts to Solve Any Business Strategy Problem in 2026</title>
+<meta name="description" content="A curated library of 100 AI mega-prompts for business strategy, market analysis, finance, marketing, operations, leadership, innovation and crisis management.">
+<style>
+  :root{
+    --ink:#1b1f27;
+    --sub:#5a6270;
+    --bg:#fbfaf7;
+    --card:#ffffff;
+    --accent:#0f6f5c;
+    --accent2:#c46a2e;
+    --line:#e8e4da;
+    --chip:#eef4f2;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:'Georgia','Times New Roman',serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.7;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px 80px;}
+  header.hero{
+    position:relative;
+    background:linear-gradient(160deg,#0f6f5c 0%,#0a4c40 100%);
+    color:#fff;
+    padding:64px 24px 56px;
+    text-align:center;
+  }
+  header.hero .kicker{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    font-size:12.5px;
+    opacity:.85;
+    margin-bottom:14px;
+  }
+  header.hero h1{
+    font-size:2.5rem;
+    line-height:1.25;
+    margin:0 auto 18px;
+    max-width:780px;
+    font-weight:700;
+  }
+  header.hero p.deck{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    max-width:620px;
+    margin:0 auto;
+    font-size:1.05rem;
+    opacity:.92;
+  }
+  .hero-img{
+    width:100%;
+    max-width:880px;
+    margin:-40px auto 0;
+    display:block;
+    border-radius:14px;
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+    position:relative;
+    z-index:2;
+  }
+  .hero-img-wrap{padding:0 24px;}
+  .meta-row{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:13.5px;
+    color:var(--sub);
+    text-align:center;
+    margin:22px 0 40px;
+  }
+  .translate-bar{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:16px 18px;
+    margin:0 0 40px;
+    font-family:'Helvetica Neue',Arial,sans-serif;
+  }
+  .translate-bar .label{
+    font-size:12.5px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    color:var(--sub);
+    margin-bottom:10px;
+    display:block;
+  }
+  .translate-buttons{display:flex;flex-wrap:wrap;gap:8px;}
+  .translate-buttons button{
+    border:1px solid var(--accent);
+    background:#fff;
+    color:var(--accent);
+    padding:8px 14px;
+    border-radius:20px;
+    font-size:13.5px;
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    cursor:pointer;
+    transition:.15s;
+  }
+  .translate-buttons button:hover{background:var(--accent);color:#fff;}
+  .translate-buttons button.reset{border-color:var(--accent2);color:var(--accent2);}
+  .translate-buttons button.reset:hover{background:var(--accent2);color:#fff;}
+  #google_translate_element{margin-top:10px;font-size:0;}
+
+  h2{
+    font-size:1.55rem;
+    margin:52px 0 6px;
+    color:var(--ink);
+    border-left:5px solid var(--accent);
+    padding-left:14px;
+  }
+  h2 .num{color:var(--accent2);font-family:'Helvetica Neue',Arial,sans-serif;}
+  .section-intro{color:var(--sub);font-size:1rem;margin:10px 0 22px;}
+  .section-img{
+    width:100%;
+    border-radius:10px;
+    margin:14px 0 22px;
+    display:block;
+  }
+  figcaption{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:12.5px;
+    color:var(--sub);
+    text-align:center;
+    margin:-14px 0 24px;
+  }
+  ol.prompts{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:22px 22px 22px 44px;
+    margin:0 0 12px;
+  }
+  ol.prompts li{
+    margin:0 0 14px;
+    padding-left:6px;
+  }
+  ol.prompts li::marker{color:var(--accent2);font-weight:700;}
+  ol.prompts code{
+    background:var(--chip);
+    padding:2px 6px;
+    border-radius:5px;
+    font-family:'SFMono-Regular',Consolas,monospace;
+    font-size:.85em;
+    color:#0a4c40;
+  }
+  .toc{
+    background:var(--chip);
+    border-radius:12px;
+    padding:22px 26px;
+    margin:36px 0;
+    font-family:'Helvetica Neue',Arial,sans-serif;
+  }
+  .toc .label{font-size:12.5px;text-transform:uppercase;letter-spacing:1.5px;color:var(--accent);margin-bottom:12px;display:block;font-weight:700;}
+  .toc ul{columns:2;column-gap:28px;margin:0;padding-left:18px;font-size:14.5px;}
+  .toc li{margin-bottom:8px;break-inside:avoid;}
+  .toc a{color:var(--ink);text-decoration:none;}
+  .toc a:hover{color:var(--accent);text-decoration:underline;}
+  .callout{
+    background:#fff6ec;
+    border:1px solid #f0dcc0;
+    border-radius:12px;
+    padding:20px 24px;
+    margin:40px 0;
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:14.5px;
+  }
+  .callout strong{color:var(--accent2);}
+  footer.cta{
+    margin-top:56px;
+    text-align:center;
+    padding:36px 20px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+  }
+  footer.cta h3{margin-top:0;}
+  p{font-size:1.02rem;}
+  @media (max-width:600px){
+    header.hero h1{font-size:1.7rem;}
+    .toc ul{columns:1;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="kicker">Business Strategy · AI Prompt Library</span>
+  <h1>100 AI Mega-Prompts to Solve Any Business Strategy Problem in 2026</h1>
+  <p class="deck">A field-tested prompt library that turns any AI assistant into a strategist, analyst, CFO, marketer, and crisis manager — one copy-paste away.</p>
+</header>
+
+<div class="hero-img-wrap">
+  <img class="hero-img" src="https://picsum.photos/seed/mega-strategy-hero/1600/900" alt="Business strategy team reviewing plans in a modern office">
+</div>
+
+<div class="wrap">
+  <p class="meta-row">14 min read &nbsp;·&nbsp; Updated August 2026 &nbsp;·&nbsp; Strategy &amp; AI Operations</p>
+
+  <div class="translate-bar">
+    <span class="label">Read this article in your language</span>
+    <div class="translate-buttons">
+      <button onclick="translateTo('hi')">हिन्दी (Hindi)</button>
+      <button onclick="translateTo('ta')">தமிழ் (Tamil)</button>
+      <button onclick="translateTo('de')">Deutsch (German)</button>
+      <button onclick="translateTo('zh-CN')">中文 (Chinese)</button>
+      <button onclick="translateTo('es')">Español (Spanish)</button>
+      <button onclick="translateTo('fr')">Français (French)</button>
+      <button onclick="translateTo('pa')">ਪੰਜਾਬੀ (Punjabi)</button>
+      <button class="reset" onclick="translateTo('en')">Original (English)</button>
+    </div>
+    <div id="google_translate_element"></div>
+  </div>
+
+  <p>Most people use AI like a search bar. Strategists use it like a war room. The difference is not the model — it is the prompt. A well-built "mega-prompt" bundles context, constraints, frameworks, and desired output into a single instruction, so instead of a vague paragraph you get a boardroom-ready analysis. Below are 100 of these mega-prompts, organized into ten business-critical categories, each one written so you can paste it directly into any AI assistant and adapt the bracketed details to your company.</p>
+
+  <div class="toc">
+    <span class="label">Jump to a category</span>
+    <ul>
+      <li><a href="#strategy">1. Strategic Planning &amp; Vision</a></li>
+      <li><a href="#market">2. Market &amp; Competitive Analysis</a></li>
+      <li><a href="#finance">3. Financial Strategy &amp; Risk</a></li>
+      <li><a href="#marketing">4. Marketing &amp; Branding</a></li>
+      <li><a href="#sales">5. Sales &amp; Customer Growth</a></li>
+      <li><a href="#ops">6. Operations &amp; Efficiency</a></li>
+      <li><a href="#leadership">7. Leadership &amp; Team Management</a></li>
+      <li><a href="#innovation">8. Innovation &amp; Product</a></li>
+      <li><a href="#crisis">9. Crisis &amp; Problem Solving</a></li>
+      <li><a href="#digital">10. Digital Transformation &amp; AI</a></li>
+    </ul>
+  </div>
+
+  <h2 id="strategy"><span class="num">01 —</span> Strategic Planning &amp; Vision</h2>
+  <p class="section-intro">These prompts force clarity before action. Use them at the start of a planning cycle, when a company is drifting, or when leadership disagrees about direction.</p>
+  <img class="section-img" src="https://picsum.photos/seed/vision-planning-2026/1200/700" alt="Executives planning long-term company vision on a glass board">
+  <figcaption>Vision work fails without structure — these prompts supply it.</figcaption>
+  <ol class="prompts">
+    <li>Act as a McKinsey partner. Build a 3-horizon growth roadmap for <code>[company]</code> over the next 5 years, splitting core, adjacent, and transformational bets.</li>
+    <li>Write a one-page strategic narrative explaining why <code>[company]</code> exists, who it serves, and what it refuses to do.</li>
+    <li>Run a pre-mortem: assume our 2027 strategy failed completely. List the 10 most likely causes, ranked by probability.</li>
+    <li>Compare our current strategy against Porter's five forces and flag the two weakest points.</li>
+    <li>Translate our mission statement into five measurable strategic objectives with owners and deadlines.</li>
+    <li>Stress-test our five-year plan against three economic scenarios: recession, stagnation, and boom.</li>
+    <li>Design a strategy-on-a-page canvas for <code>[business unit]</code> covering goals, bets, metrics, and risks.</li>
+    <li>Identify which of our current initiatives should be killed to fund our top strategic priority.</li>
+    <li>Draft a board memo justifying a pivot from <code>[old model]</code> to <code>[new model]</code>, anticipating objections.</li>
+    <li>Score our strategic options using a weighted matrix of impact, cost, and time-to-value.</li>
+  </ol>
+
+  <h2 id="market"><span class="num">02 —</span> Market &amp; Competitive Analysis</h2>
+  <p class="section-intro">Markets move faster than quarterly reports. These prompts compress weeks of research into a single, structured pass.</p>
+  <ol class="prompts">
+    <li>Map the competitive landscape for <code>[industry]</code> into leaders, challengers, and niche players, with one differentiator each.</li>
+    <li>Analyze <code>[competitor]</code>'s last three product launches and infer their next 12-month roadmap.</li>
+    <li>Build a SWOT for <code>[company]</code> against its top two rivals, using only verifiable, recent data.</li>
+    <li>Identify three underserved customer segments in <code>[market]</code> that competitors are ignoring.</li>
+    <li>Summarize the biggest regulatory shifts affecting <code>[industry]</code> in the last 12 months and their strategic implications.</li>
+    <li>Estimate total addressable market for <code>[product idea]</code> using top-down and bottom-up methods, and reconcile the gap.</li>
+    <li>List five early warning signals that would indicate <code>[market]</code> is entering a downturn.</li>
+    <li>Compare pricing models across our top five competitors and recommend where we are under- or over-priced.</li>
+    <li>Identify white-space opportunities where our capabilities overlap with unmet market demand.</li>
+    <li>Draft a battlecard our sales team can use when competing directly against <code>[competitor]</code>.</li>
+  </ol>
+
+  <h2 id="finance"><span class="num">03 —</span> Financial Strategy &amp; Risk Management</h2>
+  <p class="section-intro">Every strategic idea eventually meets a spreadsheet. These prompts pressure-test the numbers before the numbers test you.</p>
+  <img class="section-img" src="https://picsum.photos/seed/finance-risk-analysis/1200/700" alt="Financial charts and risk analysis dashboards on a screen">
+  <figcaption>Numbers decide which strategies survive contact with reality.</figcaption>
+  <ol class="prompts">
+    <li>Build a break-even analysis for <code>[new initiative]</code> including fixed costs, variable costs, and contribution margin.</li>
+    <li>Identify the top five financial risks in our current plan and propose a mitigation for each.</li>
+    <li>Model three pricing scenarios for <code>[product]</code> and project their impact on margin and volume.</li>
+    <li>Draft a cash-flow stress test assuming a 20% revenue drop over two quarters.</li>
+    <li>Explain in plain language why our <code>[metric]</code> is underperforming industry benchmarks and what levers fix it.</li>
+    <li>Prioritize our capital allocation across <code>[list of projects]</code> using expected ROI and payback period.</li>
+    <li>Draft an investor-ready explanation of our unit economics for <code>[business line]</code>.</li>
+    <li>Build a cost-reduction plan that protects customer experience while cutting 10% of operating expense.</li>
+    <li>Assess whether <code>[funding option]</code> or <code>[alternative]</code> better fits our growth stage and risk appetite.</li>
+    <li>Design a simple financial dashboard with the eight metrics leadership should review weekly.</li>
+  </ol>
+
+  <h2 id="marketing"><span class="num">04 —</span> Marketing &amp; Branding</h2>
+  <p class="section-intro">Positioning problems disguise themselves as marketing problems. These prompts fix the message by fixing the thinking behind it.</p>
+  <ol class="prompts">
+    <li>Write a positioning statement for <code>[product]</code> that a competitor could not credibly copy.</li>
+    <li>Audit our brand voice across five recent touchpoints and flag inconsistencies.</li>
+    <li>Design a messaging hierarchy for <code>[audience]</code> with one primary promise and three supporting proofs.</li>
+    <li>Propose a campaign concept that ties <code>[product benefit]</code> to a real customer pain point, not a feature list.</li>
+    <li>Draft three headline variations for <code>[campaign]</code> optimized for clarity over cleverness.</li>
+    <li>Identify which marketing channel is likely underperforming relative to its cost, based on <code>[data provided]</code>.</li>
+    <li>Build a 90-day content plan that builds category authority for <code>[topic]</code>.</li>
+    <li>Rewrite our homepage headline and subhead so a stranger understands our value in five seconds.</li>
+    <li>Design a customer referral program aligned with <code>[product]</code>'s natural sharing moment.</li>
+    <li>Diagnose why <code>[campaign]</code> underperformed using funnel data and propose two fixes, not five.</li>
+  </ol>
+
+  <h2 id="sales"><span class="num">05 —</span> Sales &amp; Customer Growth</h2>
+  <p class="section-intro">Revenue problems are rarely about effort — they are about process. These prompts find the leak in the funnel.</p>
+  <img class="section-img" src="https://picsum.photos/seed/sales-growth-funnel/1200/700" alt="Sales team analyzing a customer growth funnel on a laptop">
+  <figcaption>Most sales problems live in the funnel, not the pitch.</figcaption>
+  <ol class="prompts">
+    <li>Analyze our sales funnel and identify the single stage causing the largest drop-off.</li>
+    <li>Draft a cold outreach sequence for <code>[persona]</code> that leads with a problem, not a pitch.</li>
+    <li>Design an objection-handling script for the three most common reasons <code>[buyer]</code> says no.</li>
+    <li>Build a customer segmentation model that ranks accounts by expansion potential.</li>
+    <li>Draft a win-back email sequence for customers who churned in the last 90 days.</li>
+    <li>Identify upsell opportunities within our current customer base using usage patterns described here: <code>[data]</code>.</li>
+    <li>Design a discovery-call framework that uncovers budget and urgency within the first ten minutes.</li>
+    <li>Propose a customer success playbook that reduces churn risk in the first 60 days after signup.</li>
+    <li>Build a lead-scoring model using the firmographic and behavioral signals we already collect.</li>
+    <li>Draft a renewal negotiation strategy for an at-risk enterprise account worth <code>[value]</code>.</li>
+  </ol>
+
+  <h2 id="ops"><span class="num">06 —</span> Operations &amp; Process Optimization</h2>
+  <p class="section-intro">Strategy dies quietly in broken processes. These prompts surface the friction leadership rarely sees firsthand.</p>
+  <ol class="prompts">
+    <li>Map our current <code>[process]</code> end-to-end and flag every step that adds no customer value.</li>
+    <li>Redesign <code>[workflow]</code> to cut cycle time by 30% without adding headcount.</li>
+    <li>Identify the three bottlenecks most likely slowing down <code>[department]</code>'s output.</li>
+    <li>Draft a standard operating procedure for <code>[recurring task]</code> that a new hire could follow unaided.</li>
+    <li>Design a vendor evaluation scorecard for choosing between <code>[option A]</code> and <code>[option B]</code>.</li>
+    <li>Propose an automation plan for the five most repetitive tasks in <code>[team]</code>'s weekly workload.</li>
+    <li>Build a capacity plan for <code>[team]</code> that anticipates a 40% volume increase.</li>
+    <li>Identify quality-control gaps in our current <code>[process]</code> using the incident data described here: <code>[data]</code>.</li>
+    <li>Design a supplier risk-diversification plan to reduce dependency on <code>[single supplier]</code>.</li>
+    <li>Draft an operations dashboard tracking the five metrics that best predict delivery delays.</li>
+  </ol>
+
+  <h2 id="leadership"><span class="num">07 —</span> Leadership &amp; Team Management</h2>
+  <p class="section-intro">Culture and execution live or die at the management layer. These prompts sharpen the human side of strategy.</p>
+  <img class="section-img" src="https://picsum.photos/seed/leadership-team-management/1200/700" alt="A manager leading a discussion with a small team around a table">
+  <figcaption>Execution is a leadership problem before it is a strategy problem.</figcaption>
+  <ol class="prompts">
+    <li>Draft a difficult feedback conversation script for a high performer with a growing attitude problem.</li>
+    <li>Design a 30-60-90 day plan for a new <code>[role]</code> hire.</li>
+    <li>Propose a restructuring plan for <code>[team]</code> that reduces reporting layers without losing accountability.</li>
+    <li>Draft a change-management communication plan for rolling out <code>[new policy]</code> across the company.</li>
+    <li>Identify likely causes of low morale in <code>[team]</code> based on the survey data described here: <code>[data]</code>.</li>
+    <li>Design a succession plan for <code>[key role]</code> that reduces single-person dependency risk.</li>
+    <li>Draft a meeting-reduction policy that protects deep work without hurting alignment.</li>
+    <li>Build a performance-review framework that separates skill gaps from motivation gaps.</li>
+    <li>Propose an onboarding redesign that gets new hires to full productivity two weeks faster.</li>
+    <li>Draft a delegation plan that frees up 20% of a founder's or executive's weekly time.</li>
+  </ol>
+
+  <h2 id="innovation"><span class="num">08 —</span> Innovation &amp; Product Development</h2>
+  <p class="section-intro">Innovation dies in committee more often than in the market. These prompts protect ideas long enough to test them properly.</p>
+  <ol class="prompts">
+    <li>Generate ten product feature ideas that solve <code>[core customer pain point]</code>, ranked by build effort versus impact.</li>
+    <li>Design a lean experiment to validate <code>[idea]</code> in under two weeks with minimal spend.</li>
+    <li>Draft a product-kill checklist to decide whether <code>[underperforming feature]</code> should be sunset.</li>
+    <li>Identify the riskiest assumption behind <code>[new product]</code> and design a test for it.</li>
+    <li>Build a prioritization framework for our product backlog using reach, impact, confidence, and effort.</li>
+    <li>Draft a customer research plan to uncover unmet needs in <code>[segment]</code>.</li>
+    <li>Propose three ways to reduce time-to-value for new users of <code>[product]</code>.</li>
+    <li>Design an innovation pipeline that balances quick wins with longer bets.</li>
+    <li>Draft a competitive teardown of <code>[rival product]</code> highlighting where we can leapfrog it.</li>
+    <li>Identify which features of <code>[product]</code> are underused and worth simplifying or removing.</li>
+  </ol>
+
+  <h2 id="crisis"><span class="num">09 —</span> Crisis Management &amp; Problem Solving</h2>
+  <p class="section-intro">These are the prompts to keep pinned for the day something breaks — a PR issue, a key departure, or a sudden revenue drop.</p>
+  <img class="section-img" src="https://picsum.photos/seed/crisis-problem-solving-room/1200/700" alt="A team gathered around a table during an urgent business decision">
+  <figcaption>Clear thinking under pressure is a process, not a personality trait.</figcaption>
+  <ol class="prompts">
+    <li>Act as a crisis advisor. Draft a first-24-hours response plan for <code>[situation]</code>.</li>
+    <li>Use root-cause analysis (5 Whys) to diagnose why <code>[problem]</code> keeps recurring.</li>
+    <li>Draft an internal communication explaining <code>[bad news]</code> to employees without causing panic.</li>
+    <li>Design a decision framework for choosing between <code>[option A]</code> and <code>[option B]</code> under time pressure.</li>
+    <li>Draft a customer-facing apology and remediation plan for <code>[service failure]</code>.</li>
+    <li>Identify the three most likely second-order effects of decision <code>[X]</code> before we commit to it.</li>
+    <li>Build a contingency plan if our largest customer, worth <code>[percentage]</code> of revenue, churns.</li>
+    <li>Draft a media holding statement for <code>[situation]</code> that avoids admitting unverified liability.</li>
+    <li>Design a rapid triage checklist for classifying incoming problems as urgent, important, or noise.</li>
+    <li>Propose a post-mortem template that turns <code>[recent failure]</code> into three actionable process fixes.</li>
+  </ol>
+
+  <h2 id="digital"><span class="num">10 —</span> Digital Transformation &amp; AI Strategy</h2>
+  <p class="section-intro">Most "AI strategies" are really operating-model questions in disguise. These prompts keep the technology in service of the business, not the other way around.</p>
+  <ol class="prompts">
+    <li>Audit our current workflows and identify the five best candidates for AI-assisted automation.</li>
+    <li>Draft an AI adoption roadmap for <code>[department]</code> that starts with low-risk, high-value use cases.</li>
+    <li>Design a data-governance checklist to follow before deploying AI tools on customer data.</li>
+    <li>Identify where AI is most likely to be misapplied in our organization and why.</li>
+    <li>Draft a training plan to bring <code>[team]</code> up to speed on using AI tools responsibly.</li>
+    <li>Build a build-vs-buy framework for evaluating AI vendors against in-house development.</li>
+    <li>Design a metric set to measure ROI from our AI initiatives over the next two quarters.</li>
+    <li>Draft an internal policy on acceptable AI use that balances productivity with data security.</li>
+    <li>Identify legacy systems most at risk of becoming a bottleneck to our digital roadmap.</li>
+    <li>Propose a phased digital-transformation plan for <code>[legacy process]</code> that minimizes disruption to customers.</li>
+  </ol>
+
+  <div class="callout">
+    <strong>How to use this library:</strong> Don't run all 100 prompts at once. Pick the category matching your current bottleneck, run three to five prompts back-to-back in the same conversation, and let the AI build on its own earlier answers. Strategy sharpens through iteration, not a single perfect prompt.
+  </div>
+
+  <h2 style="border:none;padding-left:0;">Turning Prompts Into Practice</h2>
+  <p>A prompt library is only as useful as the discipline behind it. The strongest teams treat these mega-prompts the way they treat any strategic tool: reviewed quarterly, edited to reflect real company language, and paired with a human who checks the output against ground truth. AI can compress the time it takes to get a first draft of a strategy, a market map, or a crisis plan — but judgment, context, and accountability still belong to the people running the business. Used that way, this list stops being a novelty and becomes what it was designed to be: a working operating system for better decisions, department by department, quarter by quarter.</p>
+
+  <footer class="cta">
+    <h3>Save this library</h3>
+    <p>Bookmark this page, or copy the categories most relevant to your role into your own prompt workspace.</p>
+  </footer>
+</div>
+
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement(
+      { pageLanguage: 'en', autoDisplay: false },
+      'google_translate_element'
+    );
+  }
+
+  function translateTo(lang) {
+    if (lang === 'en') {
+      var combo = document.querySelector('select.goog-te-combo');
+      if (combo) {
+        combo.value = 'en';
+        combo.dispatchEvent(new Event('change'));
+      } else {
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+        location.reload();
+      }
+      return;
+    }
+    var tryClick = function () {
+      var combo = document.querySelector('select.goog-te-combo');
+      if (combo) {
+        combo.value = lang;
+        combo.dispatchEvent(new Event('change'));
+      } else {
+        setTimeout(tryClick, 300);
+      }
+    };
+    tryClick();
+  }
+</script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>
